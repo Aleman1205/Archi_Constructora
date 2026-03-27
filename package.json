@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "next dev",
+    "images:optimize": "node scripts/optimize-images.mjs",
     "build": "next build --webpack",
     "check": "npm run build",
     "start": "next start"

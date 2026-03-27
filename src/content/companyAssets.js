@@ -1,21 +1,21 @@
 const historicalImageSources = [
-  "/images/old_i/20260322_1705_Image Generation_simple_compose_01kmbwpfwvf4mteaqegbt6zjmf.png",
-  "/images/old_i/20260322_1707_Modern Bauhaus Facade_simple_compose_01kmbwtm0je338gdmavcyc4t1z.png",
-  "/images/old_i/20260322_1708_Image Generation_simple_compose_01kmbwvpgjeawv4ch2eqtkkbxr.png",
-  "/images/old_i/20260322_1708_Image Generation_simple_compose_01kmbwx3mmf6csz8azvksx4y4r.png",
-  "/images/old_i/20260322_1709_Image Generation_simple_compose_01kmbwxrc3eg6rcj9f9y39ghpa.png",
+  "/images/old_i/20260322_1705_Image Generation_simple_compose_01kmbwpfwvf4mteaqegbt6zjmf.webp",
+  "/images/old_i/20260322_1707_Modern Bauhaus Facade_simple_compose_01kmbwtm0je338gdmavcyc4t1z.webp",
+  "/images/old_i/20260322_1708_Image Generation_simple_compose_01kmbwvpgjeawv4ch2eqtkkbxr.webp",
+  "/images/old_i/20260322_1708_Image Generation_simple_compose_01kmbwx3mmf6csz8azvksx4y4r.webp",
+  "/images/old_i/20260322_1709_Image Generation_simple_compose_01kmbwxrc3eg6rcj9f9y39ghpa.webp",
 ];
 
 const portfolioImageSources = [
-  "/images/new_i/20260322_1709_Image Generation_simple_compose_01kmbwyxd3fv79cxjr8c0jdgvv.png",
-  "/images/new_i/20260322_1710_Image Generation_simple_compose_01kmbx0ybtetesk62rzgfz1v3n.png",
-  "/images/new_i/20260322_1711_Image Generation_simple_compose_01kmbx233pec7aar27kg8mm8r5.png",
-  "/images/new_i/20260322_1712_Image Generation_simple_compose_01kmbx3dy0f0qs3j06gpesv01x.png",
-  "/images/new_i/20260322_1714_Image Generation_simple_compose_01kmbx808hedf95bhdyssfdgb3.png",
-  "/images/new_i/20260322_1715_Image Generation_simple_compose_01kmbx8z53f52s5qd8kxkctc2c.png",
-  "/images/new_i/20260322_1715_Image Generation_simple_compose_01kmbx9wkhfaa9hyh3d8nqfyar.png",
-  "/images/new_i/20260322_1716_Image Generation_simple_compose_01kmbxantffg0tr3hr3r86dvqe.png",
-  "/images/new_i/20260322_1716_Image Generation_simple_compose_01kmbxbkbnfyc9690b4z3pze1y.png",
+  "/images/new_i/20260322_1709_Image Generation_simple_compose_01kmbwyxd3fv79cxjr8c0jdgvv.webp",
+  "/images/new_i/20260322_1710_Image Generation_simple_compose_01kmbx0ybtetesk62rzgfz1v3n.webp",
+  "/images/new_i/20260322_1711_Image Generation_simple_compose_01kmbx233pec7aar27kg8mm8r5.webp",
+  "/images/new_i/20260322_1712_Image Generation_simple_compose_01kmbx3dy0f0qs3j06gpesv01x.webp",
+  "/images/new_i/20260322_1714_Image Generation_simple_compose_01kmbx808hedf95bhdyssfdgb3.webp",
+  "/images/new_i/20260322_1715_Image Generation_simple_compose_01kmbx8z53f52s5qd8kxkctc2c.webp",
+  "/images/new_i/20260322_1715_Image Generation_simple_compose_01kmbx9wkhfaa9hyh3d8nqfyar.webp",
+  "/images/new_i/20260322_1716_Image Generation_simple_compose_01kmbxantffg0tr3hr3r86dvqe.webp",
+  "/images/new_i/20260322_1716_Image Generation_simple_compose_01kmbxbkbnfyc9690b4z3pze1y.webp",
 ];
 
 const historicalVideoSources = [
